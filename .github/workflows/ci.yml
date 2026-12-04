@@ -1,0 +1,36 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: python --version
+      - name: Tests
+        run: python -m unittest discover -s tests -t .
+      - name: Demo
+        run: python -m marlin_config_diff diff samples/stock samples/printer-b --fail-on none
+      - name: Safe printer exits 0
+        shell: bash
+        run: python -m marlin_config_diff diff samples/stock samples/printer-a
+      - name: Planted risks exit 1
+        shell: bash
+        run: |
+          if python -m marlin_config_diff risks samples/stock samples/printer-b; then
+            echo "expected exit 1"
+            exit 1
+          fi

@@ -1,0 +1,323 @@
+{
+  "old": "samples/stock",
+  "new": "samples/printer-b",
+  "summary": {
+    "ADDED": 0,
+    "REMOVED": 0,
+    "MOVED": 1,
+    "ENABLED": 0,
+    "DISABLED": 3,
+    "CHANGED": 5,
+    "UNCHANGED": 54
+  },
+  "changes": [
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 23,
+      "name": "HEATER_0_MAXTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 23,
+        "name": "HEATER_0_MAXTEMP",
+        "state": "on",
+        "value": "275",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 23,
+        "name": "HEATER_0_MAXTEMP",
+        "state": "on",
+        "value": "315",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "DISABLED",
+      "file": "Configuration.h",
+      "line": 30,
+      "name": "THERMAL_PROTECTION_BED",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 30,
+        "name": "THERMAL_PROTECTION_BED",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 30,
+        "name": "THERMAL_PROTECTION_BED",
+        "state": "off",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "DISABLED",
+      "file": "Configuration.h",
+      "line": 32,
+      "name": "PREVENT_COLD_EXTRUSION",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 32,
+        "name": "PREVENT_COLD_EXTRUSION",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 32,
+        "name": "PREVENT_COLD_EXTRUSION",
+        "state": "off",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration.h",
+      "line": 33,
+      "name": "EXTRUDE_MINTEMP",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 33,
+        "name": "EXTRUDE_MINTEMP",
+        "state": "on",
+        "value": "170",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 33,
+        "name": "EXTRUDE_MINTEMP",
+        "state": "on",
+        "value": "140",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "DISABLED",
+      "file": "Configuration.h",
+      "line": 36,
+      "name": "MAX_SOFTWARE_ENDSTOPS",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration.h",
+        "line": 36,
+        "name": "MAX_SOFTWARE_ENDSTOPS",
+        "state": "on",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 36,
+        "name": "MAX_SOFTWARE_ENDSTOPS",
+        "state": "off",
+        "value": "",
+        "kind": "flag",
+        "guard": ""
+      }
+    },
+    {
+      "status": "MOVED",
+      "file": "Configuration.h",
+      "line": 39,
+      "name": "BLOCK_BUFFER_SIZE",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration_adv.h",
+        "line": 23,
+        "name": "BLOCK_BUFFER_SIZE",
+        "state": "on",
+        "value": "16",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration.h",
+        "line": 39,
+        "name": "BLOCK_BUFFER_SIZE",
+        "state": "on",
+        "value": "16",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration_adv.h",
+      "line": 5,
+      "name": "CONFIGURATION_ADV_H_VERSION",
+      "guard": "",
+      "also": "",
+      "old": {
+        "file": "Configuration_adv.h",
+        "line": 5,
+        "name": "CONFIGURATION_ADV_H_VERSION",
+        "state": "on",
+        "value": "02010300",
+        "kind": "number",
+        "guard": ""
+      },
+      "new": {
+        "file": "Configuration_adv.h",
+        "line": 5,
+        "name": "CONFIGURATION_ADV_H_VERSION",
+        "state": "on",
+        "value": "02010208",
+        "kind": "number",
+        "guard": ""
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration_adv.h",
+      "line": 9,
+      "name": "THERMAL_PROTECTION_PERIOD",
+      "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)",
+      "also": "",
+      "old": {
+        "file": "Configuration_adv.h",
+        "line": 9,
+        "name": "THERMAL_PROTECTION_PERIOD",
+        "state": "on",
+        "value": "40",
+        "kind": "number",
+        "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+      },
+      "new": {
+        "file": "Configuration_adv.h",
+        "line": 9,
+        "name": "THERMAL_PROTECTION_PERIOD",
+        "state": "on",
+        "value": "120",
+        "kind": "number",
+        "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+      }
+    },
+    {
+      "status": "CHANGED",
+      "file": "Configuration_adv.h",
+      "line": 12,
+      "name": "WATCH_TEMP_INCREASE",
+      "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)",
+      "also": "",
+      "old": {
+        "file": "Configuration_adv.h",
+        "line": 12,
+        "name": "WATCH_TEMP_INCREASE",
+        "state": "on",
+        "value": "2",
+        "kind": "number",
+        "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+      },
+      "new": {
+        "file": "Configuration_adv.h",
+        "line": 12,
+        "name": "WATCH_TEMP_INCREASE",
+        "state": "on",
+        "value": "1",
+        "kind": "number",
+        "guard": "ENABLED(THERMAL_PROTECTION_HOTENDS)"
+      }
+    }
+  ],
+  "risks": [
+    {
+      "id": "RISK002",
+      "severity": "critical",
+      "name": "THERMAL_PROTECTION_BED",
+      "message": "THERMAL_PROTECTION_BED disabled while TEMP_SENSOR_BED = 1",
+      "file": "Configuration.h",
+      "line": 30
+    },
+    {
+      "id": "RISK004",
+      "severity": "high",
+      "name": "PREVENT_COLD_EXTRUSION",
+      "message": "PREVENT_COLD_EXTRUSION disabled",
+      "file": "Configuration.h",
+      "line": 32
+    },
+    {
+      "id": "RISK006",
+      "severity": "high",
+      "name": "HEATER_0_MAXTEMP",
+      "message": "HEATER_0_MAXTEMP raised 275 -> 315",
+      "file": "Configuration.h",
+      "line": 23
+    },
+    {
+      "id": "RISK010",
+      "severity": "high",
+      "name": "MAX_SOFTWARE_ENDSTOPS",
+      "message": "MAX_SOFTWARE_ENDSTOPS disabled",
+      "file": "Configuration.h",
+      "line": 36
+    },
+    {
+      "id": "RISK005",
+      "severity": "warning",
+      "name": "EXTRUDE_MINTEMP",
+      "message": "EXTRUDE_MINTEMP lowered 170 -> 140",
+      "file": "Configuration.h",
+      "line": 33
+    },
+    {
+      "id": "RISK007",
+      "severity": "warning",
+      "name": "THERMAL_PROTECTION_PERIOD",
+      "message": "THERMAL_PROTECTION_PERIOD raised 40 -> 120",
+      "file": "Configuration_adv.h",
+      "line": 9
+    },
+    {
+      "id": "RISK008",
+      "severity": "warning",
+      "name": "WATCH_TEMP_INCREASE",
+      "message": "WATCH_TEMP_INCREASE lowered 2 -> 1",
+      "file": "Configuration_adv.h",
+      "line": 12
+    },
+    {
+      "id": "VER001",
+      "severity": "warning",
+      "name": "CONFIGURATION_ADV_H_VERSION",
+      "message": "CONFIGURATION_ADV_H_VERSION differs: 02010300 (2.1.3.0) -> 02010208 (2.1.2.8)",
+      "file": "Configuration_adv.h",
+      "line": 5
+    },
+    {
+      "id": "VER002",
+      "severity": "warning",
+      "name": "CONFIGURATION_ADV_H_VERSION",
+      "message": "new side: CONFIGURATION_H_VERSION 02010300 differs from CONFIGURATION_ADV_H_VERSION 02010208",
+      "file": "Configuration_adv.h",
+      "line": 5
+    }
+  ]
+}
