@@ -1,5 +1,7 @@
 # marlin-config-diff
 
+[![ci](https://github.com/andrew-myers-collab/marlin-config-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/marlin-config-diff/actions/workflows/ci.yml)
+
 Marlin 3D-printer firmware is configured through thousands of `#define` lines in two C header files, `Configuration.h` and `Configuration_adv.h`. A line-based text diff cannot show that one changed line turned off thermal runaway protection. This tool parses two sets of these headers, reports each define as changed, enabled, disabled, added, removed, or moved, and flags changes that weaken safety settings with a severity and a rule ID. Python 3 standard library only.
 
 ## Quick start
